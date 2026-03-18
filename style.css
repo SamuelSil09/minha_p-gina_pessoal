@@ -1,0 +1,17 @@
+
+h1 { 
+    
+    color: rgb(0, 0, 0);
+    border-bottom: 2px solid #007bff;
+
+}
+
+body {
+
+    background: color #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+
+}
+
